@@ -1,0 +1,12 @@
+package model;
+
+public enum AcaoCarta {
+    RECEBER_DINHEIRO,
+    PAGAR_DINHEIRO,
+    AVANCAR_CASAS,
+    VOLTAR_CASAS,
+    IR_PARA_INICIO,
+    IR_PARA_PRISAO,
+    RECEBER_DE_JOGADORES,
+    PAGAR_A_JOGADORES
+}
